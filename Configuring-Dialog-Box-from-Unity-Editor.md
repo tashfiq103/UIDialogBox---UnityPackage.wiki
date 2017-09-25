@@ -1,4 +1,4 @@
-•	# 2 – Button: 
+# 2 – Button
 1.	Lets’ drag and drop our “**UIDialogBox**” prefab from our “**Project**” window to our “**Hierarchy -> Canvas**”. 
 
 ![](https://github.com/tashfiq103/UIDialogBox---UnityPackage/blob/master/Screenshot/Step%20-%201.png)
@@ -46,7 +46,8 @@ public class DialogBoxTest : MonoBehaviour {
 ***
 ***
 
-•	**3 – Button:** There are only few difference between these 2 types, so I am going to show where the difference is going to be.
+# 3 – Button 
+There are only few difference between these 2 types, so I am going to show where the difference is going to be.
 1.	Let’s create another preset dialog box with 3 – button.
 
 ![](https://github.com/tashfiq103/UIDialogBox---UnityPackage/blob/master/Screenshot/Step%20-%206.png)
